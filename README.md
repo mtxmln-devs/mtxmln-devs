@@ -170,6 +170,18 @@
 
 ---
 
+
+---
+
+
+## 🏆 Seminars and Trainings
+- 11th Bicol Youth Congress Information Technology
+- 12th Bicol Youth Congress Information Technology
+- 13th Bicol Youth Congress Information Technology
+
+
+---
+
 ## Objectives as Full Stack Developer
 - Master the full software lifecycle from design to deployment.
 - Balance front-end UI mastery with back-end, database, and cloud proficiency, while leveraging AI for productivity.
